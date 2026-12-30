@@ -1,0 +1,19 @@
+{
+  "portal_url": "https://portal.example.com/kyc/new",
+  "data_folder": "./sample_data",
+  "auto_submit": false,
+  "rules": {
+    "operator": "DEMO_OPERATOR",
+    "fee_type_value": "P",
+    "max_business_name_len": 25,
+    "phone_country_code": "+92",
+    "bic_slice": [4, 8]
+  },
+  "city_to_province": {
+    "Karachi": "Sindh",
+    "Lahore": "Punjab",
+    "Islamabad": "Islamabad Capital Territory",
+    "Peshawar": "Khyber Pakhtunkhwa",
+    "Quetta": "Balochistan"
+  }
+}

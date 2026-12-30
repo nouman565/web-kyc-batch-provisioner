@@ -1,0 +1,10 @@
+config.json
+browser_profile/
+*.xlsx
+*.csv
+*.log
+.env
+__pycache__/
+*.py[cod]
+.venv/
+venv/
